@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  9 10:52:10 2026
+# Process ID: 26468
+# Current directory: D:/github/AMBA-AXI-study/CH8_VGA_SMPTE/CH8_VGA_SMPTE.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source D:/github/AMBA-AXI-study/CH8_VGA_SMPTE/CH8_VGA_SMPTE.sim/sim_1/behav/xsim/xsim.dir/tb_vga_smpte_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/github/AMBA-AXI-study/CH8_VGA_SMPTE/CH8_VGA_SMPTE.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: D:/github/AMBA-AXI-study/CH8_VGA_SMPTE/CH8_VGA_SMPTE.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/github/AMBA-AXI-study/CH8_VGA_SMPTE/CH8_VGA_SMPTE.sim/sim_1/behav/xsim/xsim.dir/tb_vga_smpte_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Dec  9 10:52:10 2026...

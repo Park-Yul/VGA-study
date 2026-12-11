@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../rtl/VGA_RGB_SW.sv" \
+"../../../../rtl/VGA_SMPTE_Decoder.sv" \
+"../../../../rtl/VGA_SMPTE_top.sv" \
+"../../../../rtl/colorbar_sol.sv" \
+"../../../../rtl/pinpline.sv" \
+"../../../../tb/tb_VGA_SMPTE.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
