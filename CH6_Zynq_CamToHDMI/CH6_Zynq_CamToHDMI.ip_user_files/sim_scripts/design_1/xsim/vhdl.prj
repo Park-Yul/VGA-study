@@ -10,5 +10,6 @@ vhdl xil_defaultlib  \
 "../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk_S00_AXI.vhd" \
 "../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk.vhd" \
 "../../../bd/design_1/ip/design_1_axi_dynclk_0_0/sim/design_1_axi_dynclk_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_0/sim/design_1_axi_gpio_0_0.vhd" \
 
 nosort

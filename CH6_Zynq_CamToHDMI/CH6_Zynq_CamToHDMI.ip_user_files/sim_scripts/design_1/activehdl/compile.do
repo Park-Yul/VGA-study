@@ -20,13 +20,15 @@ vlib activehdl/generic_baseblocks_v2_1_0
 vlib activehdl/axi_register_slice_v2_1_22
 vlib activehdl/axi_data_fifo_v2_1_21
 vlib activehdl/axi_crossbar_v2_1_23
-vlib activehdl/axi_protocol_converter_v2_1_22
 vlib activehdl/proc_sys_reset_v5_0_13
 vlib activehdl/v_vid_in_axi4s_v4_0_9
 vlib activehdl/axi_lite_ipif_v3_0_4
 vlib activehdl/v_tc_v6_1_13
 vlib activehdl/v_axi4s_vid_out_v4_0_11
 vlib activehdl/v_tc_v6_2_1
+vlib activehdl/axi_protocol_converter_v2_1_22
+vlib activehdl/interrupt_control_v3_1_4
+vlib activehdl/axi_gpio_v2_0_24
 
 vmap xilinx_vip activehdl/xilinx_vip
 vmap xpm activehdl/xpm
@@ -47,13 +49,15 @@ vmap generic_baseblocks_v2_1_0 activehdl/generic_baseblocks_v2_1_0
 vmap axi_register_slice_v2_1_22 activehdl/axi_register_slice_v2_1_22
 vmap axi_data_fifo_v2_1_21 activehdl/axi_data_fifo_v2_1_21
 vmap axi_crossbar_v2_1_23 activehdl/axi_crossbar_v2_1_23
-vmap axi_protocol_converter_v2_1_22 activehdl/axi_protocol_converter_v2_1_22
 vmap proc_sys_reset_v5_0_13 activehdl/proc_sys_reset_v5_0_13
 vmap v_vid_in_axi4s_v4_0_9 activehdl/v_vid_in_axi4s_v4_0_9
 vmap axi_lite_ipif_v3_0_4 activehdl/axi_lite_ipif_v3_0_4
 vmap v_tc_v6_1_13 activehdl/v_tc_v6_1_13
 vmap v_axi4s_vid_out_v4_0_11 activehdl/v_axi4s_vid_out_v4_0_11
 vmap v_tc_v6_2_1 activehdl/v_tc_v6_2_1
+vmap axi_protocol_converter_v2_1_22 activehdl/axi_protocol_converter_v2_1_22
+vmap interrupt_control_v3_1_4 activehdl/interrupt_control_v3_1_4
+vmap axi_gpio_v2_0_24 activehdl/axi_gpio_v2_0_24
 
 vlog -work xilinx_vip  -sv2k12 "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
 "C:/Xilinx/Vivado/2020.2/data/xilinx_vip/hdl/axi4stream_vip_axi4streampc.sv" \
@@ -140,12 +144,6 @@ vlog -work axi_crossbar_v2_1_23  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.g
 vlog -work xil_defaultlib  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_xbar_1/sim/design_1_xbar_1.v" \
 
-vlog -work axi_protocol_converter_v2_1_22  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
-"../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v" \
-
-vlog -work xil_defaultlib  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
-"../../../bd/design_1/ip/design_1_auto_pc_0/sim/design_1_auto_pc_0.v" \
-
 vcom -work proc_sys_reset_v5_0_13 -93 \
 "../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
 
@@ -154,7 +152,6 @@ vcom -work xil_defaultlib -93 \
 
 vlog -work xil_defaultlib  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_xbar_0/sim/design_1_xbar_0.v" \
-"../../../bd/design_1/ip/design_1_auto_pc_1/sim/design_1_auto_pc_1.v" \
 "../../../bd/design_1/ipshared/8911/src/ov5640_capture_data.v" \
 "../../../bd/design_1/ip/design_1_ov5640_capture_data_0_0/sim/design_1_ov5640_capture_data_0_0.v" \
 
@@ -199,6 +196,23 @@ vcom -work xil_defaultlib -93 \
 
 vlog -work xil_defaultlib  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
 "../../../bd/design_1/sim/design_1.v" \
+
+vlog -work axi_protocol_converter_v2_1_22  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
+"../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v" \
+
+vlog -work xil_defaultlib  -v2k5 "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/34f8/hdl" "+incdir+../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl" "+incdir+C:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" \
+"../../../bd/design_1/ip/design_1_auto_pc_0/sim/design_1_auto_pc_0.v" \
+"../../../bd/design_1/ip/design_1_auto_pc_1/sim/design_1_auto_pc_1.v" \
+"../../../bd/design_1/ip/design_1_gray_filter_pipe_rtl_0_0/sim/design_1_gray_filter_pipe_rtl_0_0.v" \
+
+vcom -work interrupt_control_v3_1_4 -93 \
+"../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/a040/hdl/interrupt_control_v3_1_vh_rfs.vhd" \
+
+vcom -work axi_gpio_v2_0_24 -93 \
+"../../../../CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/4318/hdl/axi_gpio_v2_0_vh_rfs.vhd" \
+
+vcom -work xil_defaultlib -93 \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_0/sim/design_1_axi_gpio_0_0.vhd" \
 
 vlog -work xil_defaultlib \
 "glbl.v"
