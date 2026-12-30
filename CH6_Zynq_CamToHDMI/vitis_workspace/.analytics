@@ -14,3 +14,18 @@ timestamp=[2026-12-28 13:23:42], mode=PLATFORM_GENERATION, duration=0:00:01.241,
 timestamp=[2026-12-28 13:23:42], mode=BUILD, duration=0:00:00.177, duration_ms=177, data={name=Zynq_CamtoHDMI, configuration=Debug, clean_build=true}
 timestamp=[2026-12-28 13:24:01], mode=PLATFORM_GENERATION, duration=0:00:14.832, duration_ms=14832, data={name=design_1_wrapper}
 timestamp=[2026-12-28 13:24:05], mode=BUILD, duration=0:00:03.631, duration_ms=3631, data={name=Zynq_CamtoHDMI, configuration=Debug, clean_build=false}
+timestamp=[2026-12-28 15:38:45], mode=WORKBENCH_START, duration=0:00:13.761, duration_ms=13761, data={}
+timestamp=[2026-12-28 15:38:46], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.084, duration_ms=84, data={}
+timestamp=[2026-12-28 15:38:46], mode=WORKBENCH_UI_INIT, duration=0:00:01.628, duration_ms=1628, data={editors_count=1, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,Zynq_CamtoHDMI,Zynq_CamtoHDMI_system,design_1_wrapper}
+timestamp=[2026-12-29 10:51:47], mode=WORKBENCH_START, duration=0:00:12.900, duration_ms=12900, data={}
+timestamp=[2026-12-29 10:51:48], mode=WORKBENCH_UI_INIT, duration=0:00:01.251, duration_ms=1251, data={editors_count=2, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,Zynq_CamtoHDMI,Zynq_CamtoHDMI_system,design_1_wrapper}
+timestamp=[2026-12-29 10:51:48], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.100, duration_ms=100, data={}
+timestamp=[2026-12-29 10:55:27], mode=PLATFORM_GENERATION, duration=0:00:06.242, duration_ms=6242, data={name=design_1_wrapper}
+timestamp=[2026-12-29 10:56:00], mode=PLATFORM_GENERATION, duration=0:00:04.679, duration_ms=4679, data={name=design_1_wrapper}
+timestamp=[2026-12-29 10:56:01], mode=PLATFORM_GENERATION, duration=0:00:01.503, duration_ms=1503, data={name=design_1_wrapper}
+timestamp=[2026-12-29 10:56:02], mode=BUILD, duration=0:00:00.236, duration_ms=236, data={name=Zynq_CamtoHDMI, configuration=Debug, clean_build=true}
+timestamp=[2026-12-29 10:56:31], mode=PLATFORM_GENERATION, duration=0:00:25.334, duration_ms=25334, data={name=design_1_wrapper}
+timestamp=[2026-12-29 10:56:48], mode=BUILD, duration=0:00:02.922, duration_ms=2922, data={name=Zynq_CamtoHDMI, configuration=Debug, clean_build=false}
+timestamp=[2026-12-29 21:17:41], mode=WORKBENCH_START, duration=0:00:20.627, duration_ms=20627, data={}
+timestamp=[2026-12-29 21:17:42], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.081, duration_ms=81, data={}
+timestamp=[2026-12-29 21:17:43], mode=WORKBENCH_UI_INIT, duration=0:00:01.709, duration_ms=1709, data={editors_count=1, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,Zynq_CamtoHDMI,Zynq_CamtoHDMI_system,design_1_wrapper}

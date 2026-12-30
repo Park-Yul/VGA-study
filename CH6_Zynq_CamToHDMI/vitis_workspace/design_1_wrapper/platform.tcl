@@ -22,3 +22,8 @@ platform generate -quick
 platform generate
 platform clean
 platform generate
+platform active {design_1_wrapper}
+platform generate
+platform config -updatehw {D:/github/VGA-study/CH6_Zynq_CamToHDMI/xsa/design_1_wrapper.xsa}
+platform clean
+platform generate

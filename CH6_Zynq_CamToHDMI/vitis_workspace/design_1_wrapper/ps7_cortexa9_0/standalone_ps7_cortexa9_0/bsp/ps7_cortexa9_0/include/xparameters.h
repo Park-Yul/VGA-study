@@ -310,6 +310,11 @@
 #define XPAR_PS7_SLCR_0_S_AXI_HIGHADDR 0xF8000FFF
 
 
+/* Definitions for peripheral BIN_FILTER_0 */
+#define XPAR_BIN_FILTER_0_BASEADDR 0x43C20000
+#define XPAR_BIN_FILTER_0_HIGHADDR 0x43C2FFFF
+
+
 /******************************************************************/
 
 /* Definitions for driver GPIO */

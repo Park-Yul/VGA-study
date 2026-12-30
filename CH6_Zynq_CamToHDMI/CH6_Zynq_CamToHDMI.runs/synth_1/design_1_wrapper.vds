@@ -2,8 +2,8 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Mon Dec 28 11:50:55 2026
-# Process ID: 25396
+# Start of session at: Tue Dec 29 10:43:58 2026
+# Process ID: 20980
 # Current directory: D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1
 # Command line: vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
 # Log file: D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/design_1_wrapper.vds
@@ -13,6 +13,22 @@ source design_1_wrapper.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/github/VGA-study/ip_repo'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'status_clr' has a dependency on the module local parameter or undefined parameter 'A_STATUS'.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axi' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'axis_aresetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axi_aresetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'axis_aclk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axi_aclk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'axis_aresetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 's_axi_aresetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'axis_aclk': Added interface parameter 'ASSOCIATED_BUSIF' with value 'm_axis'.
+INFO: [IP_Flow 19-4728] Bus Interface 's_axi_aclk': Added interface parameter 'ASSOCIATED_BUSIF' with value 's_axi'.
+INFO: [IP_Flow 19-4728] Bus Interface 'axis_aclk': Added interface parameter 'ASSOCIATED_RESET' with value 'axis_aresetn'.
+INFO: [IP_Flow 19-4728] Bus Interface 's_axi_aclk': Added interface parameter 'ASSOCIATED_RESET' with value 's_axi_aresetn'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/github/VGA-study/ip_repo'.
 INFO: [IP_Flow 19-4821] For module 'gray_filter_pipe_rtl', parameter 'ROUND' is inferred to be bitString format.
 INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
 INFO: [IP_Flow 19-5107] Inferred bus interface 's_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
@@ -23,7 +39,7 @@ INFO: [IP_Flow 19-4728] Bus Interface 'axis_aclk': Added interface parameter 'AS
 INFO: [IP_Flow 19-4728] Bus Interface 'axis_aclk': Added interface parameter 'ASSOCIATED_RESET' with value 'axis_aresetn'.
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/github/VGA-study/ip_repo'.
-add_files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1099.527 ; gain = 0.000
+add_files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1085.809 ; gain = 0.000
 Command: synth_design -top design_1_wrapper -part xc7z020clg400-2
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
@@ -31,15 +47,15 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg400-2
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 27784
+INFO: [Synth 8-7075] Helper process launched with PID 38012
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1099.527 ; gain = 0.000
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1085.809 ; gain = 0.000
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-1565] actual for formal port rst is neither a static name nor a globally static expression [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk.vhd:225]
 WARNING: [Synth 8-1565] actual for formal port s1_clkout0 is neither a static name nor a globally static expression [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk.vhd:227]
 WARNING: [Synth 8-1565] actual for formal port s1_clkfbout is neither a static name nor a globally static expression [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk.vhd:228]
 WARNING: [Synth 8-1565] actual for formal port s1_lock is neither a static name nor a globally static expression [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ab26/src/axi_dynclk.vhd:230]
-INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
 INFO: [Synth 8-6157] synthesizing module 'design_1' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:13]
 INFO: [Synth 8-638] synthesizing module 'design_1_HDMI_FPGA_ML_0_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_HDMI_FPGA_ML_0_0/synth/design_1_HDMI_FPGA_ML_0_0.vhd:77]
 INFO: [Synth 8-3491] module 'HDMI_FPGA_ML' declared at 'd:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/2094/hdmi_tx.vhd:67' bound to instance 'U0' of component 'HDMI_FPGA_ML' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_HDMI_FPGA_ML_0_0/synth/design_1_HDMI_FPGA_ML_0_0.vhd:117]
@@ -343,8 +359,8 @@ INFO: [Synth 8-256] done synthesizing module 'cdc_sync' (15#1) [d:/github/VGA-st
 INFO: [Synth 8-256] done synthesizing module 'GPIO_Core' (16#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/4318/hdl/axi_gpio_v2_0_vh_rfs.vhd:178]
 INFO: [Synth 8-256] done synthesizing module 'axi_gpio' (17#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/4318/hdl/axi_gpio_v2_0_vh_rfs.vhd:1351]
 INFO: [Synth 8-256] done synthesizing module 'design_1_axi_gpio_0_0' (18#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/synth/design_1_axi_gpio_0_0.vhd:84]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:904]
-INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1R706YB' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2434]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:983]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1R706YB' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2655]
 INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_1' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_auto_pc_1/synth/design_1_auto_pc_1.v:58]
 INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_22_axi_protocol_converter' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4808]
 	Parameter C_FAMILY bound to: zynq - type: string 
@@ -493,11 +509,11 @@ INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_22_r_
 INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_22_axi3_conv' (43#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v:954]
 INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_22_axi_protocol_converter' (44#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4808]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_1' (45#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_auto_pc_1/synth/design_1_auto_pc_1.v:58]
-INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1R706YB' (46#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2434]
-INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3249]
-INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (47#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3249]
-INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_1W60HW0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3658]
-INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_1W60HW0' (48#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3658]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1R706YB' (46#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2655]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3616]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (47#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:3616]
+INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_1W60HW0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:4025]
+INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_1W60HW0' (48#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:4025]
 INFO: [Synth 8-6157] synthesizing module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_xbar_0/synth/design_1_xbar_0.v:59]
 INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_23_axi_crossbar' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/bc0a/hdl/axi_crossbar_v2_1_vl_rfs.v:4884]
 	Parameter C_FAMILY bound to: zynq - type: string 
@@ -1284,15 +1300,15 @@ INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_23_addr_arbiter
 INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_23_crossbar' (67#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/bc0a/hdl/axi_crossbar_v2_1_vl_rfs.v:2239]
 INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_23_axi_crossbar' (68#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/bc0a/hdl/axi_crossbar_v2_1_vl_rfs.v:4884]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_xbar_0' (69#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_xbar_0/synth/design_1_xbar_0.v:59]
-WARNING: [Synth 8-689] width (1) of port connection 's_axi_arready' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1467]
-WARNING: [Synth 8-689] width (64) of port connection 's_axi_rdata' does not match port width (128) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1484]
-WARNING: [Synth 8-689] width (1) of port connection 's_axi_rlast' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1485]
-WARNING: [Synth 8-689] width (2) of port connection 's_axi_rresp' does not match port width (4) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1487]
-WARNING: [Synth 8-689] width (1) of port connection 's_axi_rvalid' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1488]
-WARNING: [Synth 8-7071] port 's_axi_bid' of module 'design_1_xbar_0' is unconnected for instance 'xbar' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1417]
-WARNING: [Synth 8-7071] port 's_axi_rid' of module 'design_1_xbar_0' is unconnected for instance 'xbar' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1417]
-WARNING: [Synth 8-7023] instance 'xbar' of module 'design_1_xbar_0' has 78 connections declared, but only 76 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1417]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_0' (70#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:904]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_arready' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1546]
+WARNING: [Synth 8-689] width (64) of port connection 's_axi_rdata' does not match port width (128) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1563]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_rlast' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1564]
+WARNING: [Synth 8-689] width (2) of port connection 's_axi_rresp' does not match port width (4) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1566]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_rvalid' does not match port width (2) of module 'design_1_xbar_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1567]
+WARNING: [Synth 8-7071] port 's_axi_bid' of module 'design_1_xbar_0' is unconnected for instance 'xbar' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1496]
+WARNING: [Synth 8-7071] port 's_axi_rid' of module 'design_1_xbar_0' is unconnected for instance 'xbar' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1496]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'design_1_xbar_0' has 78 connections declared, but only 76 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:1496]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_0' (70#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:983]
 INFO: [Synth 8-638] synthesizing module 'design_1_axi_vdma_0_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_axi_vdma_0_0/synth/design_1_axi_vdma_0_0.vhd:131]
 	Parameter C_S_AXI_LITE_ADDR_WIDTH bound to: 9 - type: integer 
 	Parameter C_S_AXI_LITE_DATA_WIDTH bound to: 32 - type: integer 
@@ -4158,12 +4174,19 @@ INFO: [Synth 8-256] done synthesizing module 'axi_datamover_s2mm_full_wrap' (142
 INFO: [Synth 8-256] done synthesizing module 'axi_datamover' (143#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/4ab6/hdl/axi_datamover_v5_1_vh_rfs.vhd:55436]
 INFO: [Synth 8-256] done synthesizing module 'axi_vdma' (144#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/7860/hdl/axi_vdma_v6_3_rfs.vhd:69927]
 INFO: [Synth 8-256] done synthesizing module 'design_1_axi_vdma_0_0' (145#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_axi_vdma_0_0/synth/design_1_axi_vdma_0_0.vhd:131]
-WARNING: [Synth 8-7071] port 'mm2s_frame_ptr_out' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
-WARNING: [Synth 8-7071] port 's2mm_frame_ptr_out' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
-WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
-WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
-WARNING: [Synth 8-7071] port 's2mm_introut' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
-WARNING: [Synth 8-7023] instance 'axi_vdma_0' of module 'design_1_axi_vdma_0_0' has 67 connections declared, but only 62 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:498]
+WARNING: [Synth 8-7071] port 'mm2s_frame_ptr_out' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+WARNING: [Synth 8-7071] port 's2mm_frame_ptr_out' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'design_1_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+WARNING: [Synth 8-7023] instance 'axi_vdma_0' of module 'design_1_axi_vdma_0_0' has 67 connections declared, but only 62 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:522]
+	Parameter ID_MAGIC bound to: 1112100353 - type: integer 
+	Parameter A_ID bound to: 3'b000 
+	Parameter A_CTRL bound to: 3'b001 
+	Parameter A_THRESH bound to: 3'b010 
+	Parameter A_FRAME bound to: 3'b011 
+	Parameter A_ACTIVE bound to: 3'b100 
+	Parameter A_STATUS bound to: 3'b101 
 	Parameter ROUND bound to: 1'b1 
 	Parameter WAIT_FRAME bound to: 4'b1010 
 	Parameter C_USE_DEFAULT_ACP_USER_VAL bound to: 0 - type: integer 
@@ -4236,17 +4259,17 @@ WARNING: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_proc
 WARNING: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/synth/design_1_processing_system7_0_0.v:496]
 WARNING: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/synth/design_1_processing_system7_0_0.v:496]
 WARNING: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_processing_system7' has 685 connections declared, but only 672 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/synth/design_1_processing_system7_0_0.v:496]
-WARNING: [Synth 8-7071] port 'I2C0_SDA_O' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'I2C0_SDA_T' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'I2C0_SCL_O' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'I2C0_SCL_T' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
-WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 121 connections declared, but only 111 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:587]
+WARNING: [Synth 8-7071] port 'I2C0_SDA_O' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'I2C0_SDA_T' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'I2C0_SCL_O' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'I2C0_SCL_T' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 121 connections declared, but only 111 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:645]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_M_AXI_PROTOCOL bound to: 2 - type: integer 
 	Parameter C_S_AXI_PROTOCOL bound to: 1 - type: integer 
@@ -4963,14 +4986,14 @@ WARNING: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_22_axi_
 WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_axi_register_slice' has 93 connections declared, but only 92 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/5cee/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4647]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_NUM_SLAVE_SLOTS bound to: 1 - type: integer 
-	Parameter C_NUM_MASTER_SLOTS bound to: 4 - type: integer 
+	Parameter C_NUM_MASTER_SLOTS bound to: 5 - type: integer 
 	Parameter C_AXI_ID_WIDTH bound to: 1 - type: integer 
 	Parameter C_AXI_ADDR_WIDTH bound to: 32 - type: integer 
 	Parameter C_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_AXI_PROTOCOL bound to: 2 - type: integer 
 	Parameter C_NUM_ADDR_RANGES bound to: 1 - type: integer 
-	Parameter C_M_AXI_BASE_ADDR bound to: 256'b0000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
-	Parameter C_M_AXI_ADDR_WIDTH bound to: 128'b00000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000 
+	Parameter C_M_AXI_BASE_ADDR bound to: 320'b00000000000000000000000000000000010000111100001000000000000000000000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
+	Parameter C_M_AXI_ADDR_WIDTH bound to: 160'b0000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000 
 	Parameter C_S_AXI_BASE_ID bound to: 0 - type: integer 
 	Parameter C_S_AXI_THREAD_ID_WIDTH bound to: 0 - type: integer 
 	Parameter C_AXI_SUPPORTS_USER_SIGNALS bound to: 0 - type: integer 
@@ -4979,16 +5002,16 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter C_AXI_WUSER_WIDTH bound to: 1 - type: integer 
 	Parameter C_AXI_RUSER_WIDTH bound to: 1 - type: integer 
 	Parameter C_AXI_BUSER_WIDTH bound to: 1 - type: integer 
-	Parameter C_M_AXI_WRITE_CONNECTIVITY bound to: 128'b00000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
-	Parameter C_M_AXI_READ_CONNECTIVITY bound to: 128'b00000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
+	Parameter C_M_AXI_WRITE_CONNECTIVITY bound to: 160'b0000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
+	Parameter C_M_AXI_READ_CONNECTIVITY bound to: 160'b0000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
 	Parameter C_R_REGISTER bound to: 1 - type: integer 
 	Parameter C_S_AXI_SINGLE_THREAD bound to: 1 - type: integer 
 	Parameter C_S_AXI_WRITE_ACCEPTANCE bound to: 1 - type: integer 
 	Parameter C_S_AXI_READ_ACCEPTANCE bound to: 1 - type: integer 
-	Parameter C_M_AXI_WRITE_ISSUING bound to: 128'b00000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
-	Parameter C_M_AXI_READ_ISSUING bound to: 128'b00000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
+	Parameter C_M_AXI_WRITE_ISSUING bound to: 160'b0000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
+	Parameter C_M_AXI_READ_ISSUING bound to: 160'b0000000000000000000000000000000100000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000100000000000000000000000000000001 
 	Parameter C_S_AXI_ARB_PRIORITY bound to: 0 - type: integer 
-	Parameter C_M_AXI_SECURE bound to: 128'b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_M_AXI_SECURE bound to: 160'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
 	Parameter C_CONNECTIVITY_MODE bound to: 0 - type: integer 
 	Parameter P_ONES bound to: 65'b11111111111111111111111111111111111111111111111111111111111111111 
 	Parameter P_S_AXI_BASE_ID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
@@ -4998,27 +5021,27 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter P_AXILITE bound to: 2 - type: integer 
 	Parameter P_AXILITE_SIZE bound to: 3'b010 
 	Parameter P_INCR bound to: 2'b01 
-	Parameter P_M_AXI_SUPPORTS_WRITE bound to: 4'b1111 
-	Parameter P_M_AXI_SUPPORTS_READ bound to: 4'b1111 
+	Parameter P_M_AXI_SUPPORTS_WRITE bound to: 5'b11111 
+	Parameter P_M_AXI_SUPPORTS_READ bound to: 5'b11111 
 	Parameter P_S_AXI_SUPPORTS_WRITE bound to: 1'b1 
 	Parameter P_S_AXI_SUPPORTS_READ bound to: 1'b1 
 	Parameter C_DEBUG bound to: 1 - type: integer 
 	Parameter P_RANGE_CHECK bound to: 1 - type: integer 
 	Parameter P_ADDR_DECODE bound to: 1 - type: integer 
-	Parameter P_M_AXI_ERR_MODE bound to: 128'b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter P_M_AXI_ERR_MODE bound to: 160'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
 	Parameter P_LEN bound to: 8 - type: integer 
 	Parameter P_LOCK bound to: 1 - type: integer 
 	Parameter P_FAMILY bound to: zynq - type: string 
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_NUM_SLAVE_SLOTS bound to: 1 - type: integer 
-	Parameter C_NUM_MASTER_SLOTS bound to: 4 - type: integer 
+	Parameter C_NUM_MASTER_SLOTS bound to: 5 - type: integer 
 	Parameter C_NUM_ADDR_RANGES bound to: 1 - type: integer 
 	Parameter C_AXI_ID_WIDTH bound to: 1 - type: integer 
 	Parameter C_AXI_ADDR_WIDTH bound to: 32 - type: integer 
 	Parameter C_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_AXI_PROTOCOL bound to: 2 - type: integer 
-	Parameter C_M_AXI_BASE_ADDR bound to: 256'b0000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
-	Parameter C_M_AXI_HIGH_ADDR bound to: 256'b0000000000000000000000000000000001000001001000001111111111111111000000000000000000000000000000000100001111000001111111111111111100000000000000000000000000000000010000111100000011111111111111110000000000000000000000000000000001000011000000001111111111111111 
+	Parameter C_M_AXI_BASE_ADDR bound to: 320'b00000000000000000000000000000000010000111100001000000000000000000000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
+	Parameter C_M_AXI_HIGH_ADDR bound to: 320'b00000000000000000000000000000000010000111100001011111111111111110000000000000000000000000000000001000001001000001111111111111111000000000000000000000000000000000100001111000001111111111111111100000000000000000000000000000000010000111100000011111111111111110000000000000000000000000000000001000011000000001111111111111111 
 	Parameter C_S_AXI_BASE_ID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
 	Parameter C_S_AXI_HIGH_ID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
 	Parameter C_AXI_SUPPORTS_USER_SIGNALS bound to: 0 - type: integer 
@@ -5029,11 +5052,11 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter C_AXI_BUSER_WIDTH bound to: 1 - type: integer 
 	Parameter C_S_AXI_SUPPORTS_WRITE bound to: 1'b1 
 	Parameter C_S_AXI_SUPPORTS_READ bound to: 1'b1 
-	Parameter C_M_AXI_SUPPORTS_WRITE bound to: 4'b1111 
-	Parameter C_M_AXI_SUPPORTS_READ bound to: 4'b1111 
+	Parameter C_M_AXI_SUPPORTS_WRITE bound to: 5'b11111 
+	Parameter C_M_AXI_SUPPORTS_READ bound to: 5'b11111 
 	Parameter C_S_AXI_ARB_PRIORITY bound to: 0 - type: integer 
-	Parameter C_M_AXI_SECURE bound to: 128'b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
-	Parameter C_M_AXI_ERR_MODE bound to: 128'b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_M_AXI_SECURE bound to: 160'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_M_AXI_ERR_MODE bound to: 160'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
 	Parameter C_R_REGISTER bound to: 1 - type: integer 
 	Parameter C_RANGE_CHECK bound to: 1 - type: integer 
 	Parameter C_ADDR_DECODE bound to: 1 - type: integer 
@@ -5041,8 +5064,8 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter P_AXI4 bound to: 0 - type: integer 
 	Parameter P_AXI3 bound to: 1 - type: integer 
 	Parameter P_AXILITE bound to: 2 - type: integer 
-	Parameter P_NUM_MASTER_SLOTS_DE bound to: 5 - type: integer 
-	Parameter P_NUM_MASTER_SLOTS_LOG bound to: 2 - type: integer 
+	Parameter P_NUM_MASTER_SLOTS_DE bound to: 6 - type: integer 
+	Parameter P_NUM_MASTER_SLOTS_LOG bound to: 3 - type: integer 
 	Parameter P_NUM_MASTER_SLOTS_DE_LOG bound to: 3 - type: integer 
 	Parameter P_NUM_SLAVE_SLOTS_LOG bound to: 1 - type: integer 
 	Parameter P_AXI_AUSER_WIDTH bound to: 1 - type: integer 
@@ -5053,8 +5076,8 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter P_WMESG_WIDTH bound to: 39 - type: integer 
 	Parameter P_AXILITE_ERRMODE bound to: 1 - type: integer 
 	Parameter P_NONSECURE_BIT bound to: 1 - type: integer 
-	Parameter P_M_SECURE_MASK bound to: 4'b0000 
-	Parameter P_M_AXILITE_MASK bound to: 4'b0000 
+	Parameter P_M_SECURE_MASK bound to: 5'b00000 
+	Parameter P_M_AXILITE_MASK bound to: 5'b00000 
 	Parameter P_FIXED bound to: 2'b00 
 	Parameter P_BYPASS bound to: 0 - type: integer 
 	Parameter P_LIGHTWT bound to: 7 - type: integer 
@@ -5062,16 +5085,16 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter P_R_REG_CONFIG bound to: 1 - type: integer 
 	Parameter P_DECERR bound to: 2'b11 
 	Parameter C_FAMILY bound to: zynq - type: string 
-	Parameter C_NUM_TARGETS bound to: 4 - type: integer 
-	Parameter C_NUM_TARGETS_LOG bound to: 2 - type: integer 
+	Parameter C_NUM_TARGETS bound to: 5 - type: integer 
+	Parameter C_NUM_TARGETS_LOG bound to: 3 - type: integer 
 	Parameter C_NUM_RANGES bound to: 1 - type: integer 
 	Parameter C_ADDR_WIDTH bound to: 32 - type: integer 
 	Parameter C_TARGET_ENC bound to: 1 - type: integer 
 	Parameter C_TARGET_HOT bound to: 1 - type: integer 
 	Parameter C_REGION_ENC bound to: 1 - type: integer 
-	Parameter C_BASE_ADDR bound to: 256'b0000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
-	Parameter C_HIGH_ADDR bound to: 256'b0000000000000000000000000000000001000001001000001111111111111111000000000000000000000000000000000100001111000001111111111111111100000000000000000000000000000000010000111100000011111111111111110000000000000000000000000000000001000011000000001111111111111111 
-	Parameter C_TARGET_QUAL bound to: 5'b01111 
+	Parameter C_BASE_ADDR bound to: 320'b00000000000000000000000000000000010000111100001000000000000000000000000000000000000000000000000001000001001000000000000000000000000000000000000000000000000000000100001111000001000000000000000000000000000000000000000000000000010000111100000000000000000000000000000000000000000000000000000001000011000000000000000000000000 
+	Parameter C_HIGH_ADDR bound to: 320'b00000000000000000000000000000000010000111100001011111111111111110000000000000000000000000000000001000001001000001111111111111111000000000000000000000000000000000100001111000001111111111111111100000000000000000000000000000000010000111100000011111111111111110000000000000000000000000000000001000011000000001111111111111111 
+	Parameter C_TARGET_QUAL bound to: 6'b011111 
 	Parameter C_RESOLUTION bound to: 2 - type: integer 
 	Parameter C_COMPARATOR_THRESHOLD bound to: 6 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
@@ -5094,6 +5117,12 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter C_FIX_DATA_WIDTH bound to: 30 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
 	Parameter C_VALUE bound to: 30'b010000010010000000000000000000 
+	Parameter C_DATA_WIDTH bound to: 30 - type: integer 
+	Parameter C_BITS_PER_LUT bound to: 6 - type: integer 
+	Parameter C_NUM_LUT bound to: 5 - type: integer 
+	Parameter C_FIX_DATA_WIDTH bound to: 30 - type: integer 
+	Parameter C_FAMILY bound to: rtl - type: string 
+	Parameter C_VALUE bound to: 30'b010000111100001000000000000000 
 	Parameter C_DATA_WIDTH bound to: 30 - type: integer 
 	Parameter C_BITS_PER_LUT bound to: 6 - type: integer 
 	Parameter C_NUM_LUT bound to: 5 - type: integer 
@@ -5121,7 +5150,7 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter P_PRIO_MASK bound to: 1'b0 
 	Parameter C_NUM_M bound to: 3 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
-	Parameter C_RATIO bound to: 5 - type: integer 
+	Parameter C_RATIO bound to: 6 - type: integer 
 	Parameter C_SEL_WIDTH bound to: 3 - type: integer 
 	Parameter C_DATA_WIDTH bound to: 1 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
@@ -5129,18 +5158,16 @@ WARNING: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_22_
 	Parameter C_SEL_WIDTH bound to: 1 - type: integer 
 	Parameter C_DATA_WIDTH bound to: 1 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
-	Parameter C_RATIO bound to: 5 - type: integer 
+	Parameter C_RATIO bound to: 6 - type: integer 
 	Parameter C_SEL_WIDTH bound to: 3 - type: integer 
 	Parameter C_DATA_WIDTH bound to: 36 - type: integer 
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_DATA_WIDTH bound to: 36 - type: integer 
 	Parameter C_REG_CONFIG bound to: 1 - type: integer 
 	Parameter C_FAMILY bound to: rtl - type: string 
-	Parameter C_RATIO bound to: 5 - type: integer 
+	Parameter C_RATIO bound to: 6 - type: integer 
 	Parameter C_SEL_WIDTH bound to: 3 - type: integer 
 	Parameter C_DATA_WIDTH bound to: 3 - type: integer 
-WARNING: [Synth 8-689] width (6) of port connection 'm_axi_arprot' does not match port width (12) of module 'design_1_xbar_1' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2270]
-WARNING: [Synth 8-689] width (6) of port connection 'm_axi_awprot' does not match port width (12) of module 'design_1_xbar_1' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:2274]
 INFO: [Synth 8-638] synthesizing module 'design_1_rst_ps7_0_100M_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/synth/design_1_rst_ps7_0_100M_0.vhd:74]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
@@ -5213,20 +5240,20 @@ INFO: [Synth 8-113] binding component instance 'CROSS_PLEVEL_IN2SCNDRY_s_level_o
 INFO: [Synth 8-113] binding component instance 'CROSS_PLEVEL_IN2SCNDRY_s_level_out_d5' to cell 'FDR' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ef1e/hdl/lib_cdc_v1_0_rfs.vhd:574]
 	Parameter INIT bound to: 1'b0 
 INFO: [Synth 8-113] binding component instance 'CROSS_PLEVEL_IN2SCNDRY_s_level_out_d6' to cell 'FDR' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ef1e/hdl/lib_cdc_v1_0_rfs.vhd:584]
-INFO: [Synth 8-256] done synthesizing module 'cdc_sync__parameterized4' (176#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ef1e/hdl/lib_cdc_v1_0_rfs.vhd:106]
-INFO: [Synth 8-256] done synthesizing module 'lpf' (177#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:816]
+INFO: [Synth 8-256] done synthesizing module 'cdc_sync__parameterized4' (179#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/ef1e/hdl/lib_cdc_v1_0_rfs.vhd:106]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (180#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:816]
 INFO: [Synth 8-638] synthesizing module 'sequence_psr' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:301]
 INFO: [Synth 8-638] synthesizing module 'upcnt_n' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:125]
 	Parameter C_SIZE bound to: 6 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (178#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:125]
-INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (179#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:301]
-INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (180#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1323]
-INFO: [Synth 8-256] done synthesizing module 'design_1_rst_ps7_0_100M_0' (181#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/synth/design_1_rst_ps7_0_100M_0.vhd:74]
-WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:819]
-WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:819]
-WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:819]
-WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:819]
-WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:819]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (181#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:125]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (182#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:301]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (183#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1323]
+INFO: [Synth 8-256] done synthesizing module 'design_1_rst_ps7_0_100M_0' (184#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/synth/design_1_rst_ps7_0_100M_0.vhd:74]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:898]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:898]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:898]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:898]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:898]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_PIXELS_PER_CLOCK bound to: 1 - type: integer 
 	Parameter C_COMPONENTS_PER_PIXEL bound to: 3 - type: integer 
@@ -5484,16 +5511,16 @@ WARNING: [Synth 8-7023] instance 'XPM_FIFO_ASYNC_INST' of module 'xpm_fifo_async
 INFO: [Synth 8-155] case statement is not full and has no default [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/1a1e/hdl/v_axi4s_vid_out_v4_0_vl_rfs.v:821]
 INFO: [Synth 8-155] case statement is not full and has no default [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/1a1e/hdl/v_axi4s_vid_out_v4_0_vl_rfs.v:649]
 	Parameter C_NATIVE_DATA_WIDTH bound to: 24 - type: integer 
-WARNING: [Synth 8-7071] port 'vid_vblank' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'vid_hblank' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'vid_field_id' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'locked' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'overflow' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'underflow' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'fifo_read_level' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'status' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7071] port 'sof_state_out' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
-WARNING: [Synth 8-7023] instance 'v_axi4s_vid_out_0' of module 'design_1_v_axi4s_vid_out_0_0' has 32 connections declared, but only 23 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:826]
+WARNING: [Synth 8-7071] port 'vid_vblank' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'vid_hblank' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'vid_field_id' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'locked' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'overflow' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'underflow' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'fifo_read_level' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'status' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7071] port 'sof_state_out' of module 'design_1_v_axi4s_vid_out_0_0' is unconnected for instance 'v_axi4s_vid_out_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
+WARNING: [Synth 8-7023] instance 'v_axi4s_vid_out_0' of module 'design_1_v_axi4s_vid_out_0_0' has 32 connections declared, but only 23 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:905]
 INFO: [Synth 8-638] synthesizing module 'design_1_v_tc_0_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_v_tc_0_0/synth/design_1_v_tc_0_0.vhd:97]
 	Parameter C_HAS_AXI4_LITE bound to: 1 - type: integer 
 	Parameter C_HAS_INTC_IF bound to: 0 - type: integer 
@@ -5602,21 +5629,21 @@ INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized3' [d:/github/V
 	Parameter C_AW bound to: 9 - type: integer 
 	Parameter C_BAR bound to: 9'b100000000 
 	Parameter C_FAMILY bound to: nofamily - type: string 
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized3' (193#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized3' (196#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
 INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized4' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
 	Parameter C_AB bound to: 1 - type: integer 
 	Parameter C_AW bound to: 9 - type: integer 
 	Parameter C_BAR bound to: 9'b000000000 
 	Parameter C_FAMILY bound to: nofamily - type: string 
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized4' (193#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'address_decoder__parameterized0' (193#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized4' (196#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'address_decoder__parameterized0' (196#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
 INFO: [Synth 8-226] default block is never used [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2550]
-INFO: [Synth 8-256] done synthesizing module 'slave_attachment__parameterized0' (193#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
-INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif__parameterized0' (193#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
-INFO: [Synth 8-256] done synthesizing module 'design_1_v_tc_0_0' (200#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_v_tc_0_0/synth/design_1_v_tc_0_0.vhd:97]
-WARNING: [Synth 8-7071] port 'irq' of module 'design_1_v_tc_0_0' is unconnected for instance 'v_tc_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:850]
-WARNING: [Synth 8-7071] port 'fsync_out' of module 'design_1_v_tc_0_0' is unconnected for instance 'v_tc_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:850]
-WARNING: [Synth 8-7023] instance 'v_tc_0' of module 'design_1_v_tc_0_0' has 33 connections declared, but only 31 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:850]
+INFO: [Synth 8-256] done synthesizing module 'slave_attachment__parameterized0' (196#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif__parameterized0' (196#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
+INFO: [Synth 8-256] done synthesizing module 'design_1_v_tc_0_0' (203#1) [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ip/design_1_v_tc_0_0/synth/design_1_v_tc_0_0.vhd:97]
+WARNING: [Synth 8-7071] port 'irq' of module 'design_1_v_tc_0_0' is unconnected for instance 'v_tc_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:929]
+WARNING: [Synth 8-7071] port 'fsync_out' of module 'design_1_v_tc_0_0' is unconnected for instance 'v_tc_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:929]
+WARNING: [Synth 8-7023] instance 'v_tc_0' of module 'design_1_v_tc_0_0' has 33 connections declared, but only 31 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:929]
 	Parameter C_FAMILY bound to: zynq - type: string 
 	Parameter C_PIXELS_PER_CLOCK bound to: 1 - type: integer 
 	Parameter C_COMPONENTS_PER_PIXEL bound to: 3 - type: integer 
@@ -5809,33 +5836,33 @@ WARNING: [Synth 8-7071] port 'wr_ack' of module 'xpm_fifo_async' is unconnected 
 WARNING: [Synth 8-7071] port 'almost_empty' of module 'xpm_fifo_async' is unconnected for instance 'XPM_FIFO_ASYNC_INST' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/b2aa/hdl/v_vid_in_axi4s_v4_0_vl_rfs.v:108]
 WARNING: [Synth 8-7071] port 'data_valid' of module 'xpm_fifo_async' is unconnected for instance 'XPM_FIFO_ASYNC_INST' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/b2aa/hdl/v_vid_in_axi4s_v4_0_vl_rfs.v:108]
 WARNING: [Synth 8-7023] instance 'XPM_FIFO_ASYNC_INST' of module 'xpm_fifo_async' has 26 connections declared, but only 22 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/ipshared/b2aa/hdl/v_vid_in_axi4s_v4_0_vl_rfs.v:108]
-WARNING: [Synth 8-7071] port 'fid' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_active_video' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_vblank' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_hblank' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_vsync' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_hsync' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'vtd_field_id' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'overflow' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7071] port 'underflow' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
-WARNING: [Synth 8-7023] instance 'v_vid_in_axi4s_0' of module 'design_1_v_vid_in_axi4s_0_0' has 28 connections declared, but only 19 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:882]
+WARNING: [Synth 8-7071] port 'fid' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_active_video' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_vblank' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_hblank' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_vsync' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_hsync' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'vtd_field_id' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'overflow' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7071] port 'underflow' of module 'design_1_v_vid_in_axi4s_0_0' is unconnected for instance 'v_vid_in_axi4s_0' [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
+WARNING: [Synth 8-7023] instance 'v_vid_in_axi4s_0' of module 'design_1_v_vid_in_axi4s_0_0' has 28 connections declared, but only 19 given [d:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.gen/sources_1/bd/design_1/synth/design_1.v:961]
 	Parameter DRIVE bound to: 12 - type: integer 
 	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
 	Parameter IOSTANDARD bound to: DEFAULT - type: string 
 	Parameter SLEW bound to: SLOW - type: string 
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1539.410 ; gain = 439.883
+Finished RTL Elaboration : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1548.039 ; gain = 462.230
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1539.910 ; gain = 440.383
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1559.402 ; gain = 473.594
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1539.910 ; gain = 440.383
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1559.402 ; gain = 473.594
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.664 . Memory (MB): peak = 1539.910 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.496 . Memory (MB): peak = 1559.402 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 285 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -5891,7 +5918,7 @@ Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wra
 INFO: [Project 1-1715] 6 XPM XDC files have been applied to the design.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1581.938 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1590.262 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 283 instances were transformed.
   FDR => FDRE: 276 instances
@@ -5899,27 +5926,27 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 4 instances
   SRL16 => SRL16E: 1 instance 
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.207 . Memory (MB): peak = 1581.938 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.166 . Memory (MB): peak = 1590.262 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:41 ; elapsed = 00:00:46 . Memory (MB): peak = 1581.938 ; gain = 482.410
+Finished Constraint Validation : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1590.262 ; gain = 504.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-2
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:41 ; elapsed = 00:00:46 . Memory (MB): peak = 1581.938 ; gain = 482.410
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1590.262 ; gain = 504.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/processing_system7_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 61).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 64).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/rst_ps7_0_100M/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 72).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_vid_in_axi4s_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 78).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_axi4s_vid_out_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 81).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_tc_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 84).
-Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_gpio_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 91).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/processing_system7_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 64).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 67).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/rst_ps7_0_100M/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 75).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_vid_in_axi4s_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 81).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_axi4s_vid_out_0/inst. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 84).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_tc_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 87).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_gpio_0/U0. (constraint file  D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/dont_touch.xdc, line 90).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/processing_system7_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0. (constraint file  auto generated constraint).
@@ -5938,6 +5965,7 @@ Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/v_tc_0. (constraint fi
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_dynclk_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/gray_filter_pipe_rtl_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_gpio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/bin_filter_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/\gen_axi4_axi3.axi3_conv_inst /\USE_WRITE.write_addr_inst /\USE_BURSTS.cmd_queue /inst/fifo_gen_inst/inst_fifo_gen/\gconvfifo.rf /\grf.rf /rstblk/\ngwrdrst.grst.g7serrst.gnsckt_wrst.rst_wr_reg2_inst . (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/\gen_axi4_axi3.axi3_conv_inst /\USE_WRITE.write_addr_inst /\USE_B_CHANNEL.cmd_b_queue /inst/fifo_gen_inst/inst_fifo_gen/\gconvfifo.rf /\grf.rf /rstblk/\ngwrdrst.grst.g7serrst.gnsckt_wrst.rst_wr_reg2_inst . (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/\gen_axi4_axi3.axi3_conv_inst /\USE_READ.USE_SPLIT_R.read_addr_inst /\USE_R_CHANNEL.cmd_queue /inst/fifo_gen_inst/inst_fifo_gen/\gconvfifo.rf /\grf.rf /rstblk/\ngwrdrst.grst.g7serrst.gnsckt_wrst.rst_wr_reg2_inst . (constraint file  auto generated constraint).
@@ -5966,7 +5994,7 @@ Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0/U0/I_PRMRY_
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER /\GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT /I_DATA_FIFO/\BLK_MEM.I_SYNC_FIFOGEN_FIFO /\xpm_fifo_instance.xpm_fifo_sync_inst . (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER /\GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT /I_XD_FIFO/\NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO /\xpm_fifo_instance.xpm_fifo_sync_inst . (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:47 . Memory (MB): peak = 1581.938 ; gain = 482.410
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 1590.262 ; gain = 504.453
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'mmcme2_drp'
 INFO: [Synth 8-802] inferred FSM for state register 'clk_state_reg' in module 'axi_dynclk'
@@ -6320,8 +6348,10 @@ INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_rrst_state
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base__parameterized5'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:53 ; elapsed = 00:01:00 . Memory (MB): peak = 1581.938 ; gain = 482.410
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:39 ; elapsed = 00:00:43 . Memory (MB): peak = 1590.262 ; gain = 504.453
 ---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -6363,7 +6393,7 @@ Detailed RTL Component Info :
 +---XORs : 
 	   2 Input     11 Bit         XORs := 4     
 	   2 Input     10 Bit         XORs := 4     
-	   2 Input      1 Bit         XORs := 232   
+	   2 Input      1 Bit         XORs := 233   
 +---Registers : 
 	               96 Bit    Registers := 2     
 	               75 Bit    Registers := 2     
@@ -6379,7 +6409,7 @@ Detailed RTL Component Info :
 	               37 Bit    Registers := 2     
 	               36 Bit    Registers := 2     
 	               34 Bit    Registers := 3     
-	               32 Bit    Registers := 161   
+	               32 Bit    Registers := 162   
 	               27 Bit    Registers := 4     
 	               24 Bit    Registers := 13    
 	               17 Bit    Registers := 1     
@@ -6390,14 +6420,14 @@ Detailed RTL Component Info :
 	               11 Bit    Registers := 38    
 	               10 Bit    Registers := 46    
 	                9 Bit    Registers := 23    
-	                8 Bit    Registers := 43    
+	                8 Bit    Registers := 45    
 	                7 Bit    Registers := 22    
-	                6 Bit    Registers := 20    
-	                5 Bit    Registers := 80    
+	                6 Bit    Registers := 21    
+	                5 Bit    Registers := 79    
 	                4 Bit    Registers := 105   
 	                3 Bit    Registers := 65    
-	                2 Bit    Registers := 82    
-	                1 Bit    Registers := 1029  
+	                2 Bit    Registers := 84    
+	                1 Bit    Registers := 1032  
 +---RAMs : 
 	              27K Bit	(1024 X 27 bit)          RAMs := 2     
 	              19K Bit	(512 X 38 bit)          RAMs := 1     
@@ -6421,7 +6451,7 @@ Detailed RTL Component Info :
 	   4 Input   32 Bit        Muxes := 2     
 	   4 Input   29 Bit        Muxes := 11    
 	   4 Input   28 Bit        Muxes := 17    
-	   2 Input   24 Bit        Muxes := 3     
+	   2 Input   24 Bit        Muxes := 4     
 	   2 Input   17 Bit        Muxes := 1     
 	   9 Input   16 Bit        Muxes := 1     
 	   3 Input   16 Bit        Muxes := 3     
@@ -6437,38 +6467,38 @@ Detailed RTL Component Info :
 	   4 Input   10 Bit        Muxes := 4     
 	   2 Input    9 Bit        Muxes := 15    
 	   9 Input    9 Bit        Muxes := 1     
-	   2 Input    8 Bit        Muxes := 41    
+	   2 Input    8 Bit        Muxes := 43    
 	   8 Input    8 Bit        Muxes := 7     
 	   3 Input    8 Bit        Muxes := 1     
 	   9 Input    7 Bit        Muxes := 1     
 	   2 Input    7 Bit        Muxes := 9     
 	   7 Input    7 Bit        Muxes := 1     
 	   3 Input    6 Bit        Muxes := 2     
-	   2 Input    6 Bit        Muxes := 4     
+	   2 Input    6 Bit        Muxes := 5     
 	   2 Input    5 Bit        Muxes := 65    
 	   5 Input    5 Bit        Muxes := 5     
 	   6 Input    5 Bit        Muxes := 2     
 	   9 Input    4 Bit        Muxes := 3     
 	   4 Input    4 Bit        Muxes := 4     
-	   2 Input    4 Bit        Muxes := 60    
+	   2 Input    4 Bit        Muxes := 59    
 	   3 Input    4 Bit        Muxes := 4     
 	  13 Input    4 Bit        Muxes := 2     
 	  30 Input    4 Bit        Muxes := 1     
-	   2 Input    3 Bit        Muxes := 41    
+	   2 Input    3 Bit        Muxes := 42    
 	   4 Input    3 Bit        Muxes := 6     
 	   6 Input    3 Bit        Muxes := 4     
 	   5 Input    3 Bit        Muxes := 3     
 	   3 Input    3 Bit        Muxes := 1     
 	   7 Input    2 Bit        Muxes := 2     
-	   2 Input    2 Bit        Muxes := 318   
+	   2 Input    2 Bit        Muxes := 321   
 	   4 Input    2 Bit        Muxes := 58    
 	   5 Input    2 Bit        Muxes := 5     
 	   3 Input    2 Bit        Muxes := 7     
-	   2 Input    1 Bit        Muxes := 637   
+	   2 Input    1 Bit        Muxes := 649   
 	   9 Input    1 Bit        Muxes := 8     
 	   5 Input    1 Bit        Muxes := 6     
 	   4 Input    1 Bit        Muxes := 37    
-	   3 Input    1 Bit        Muxes := 15    
+	   3 Input    1 Bit        Muxes := 17    
 	  11 Input    1 Bit        Muxes := 1     
 	   6 Input    1 Bit        Muxes := 21    
 	  13 Input    1 Bit        Muxes := 1     
@@ -6504,7 +6534,7 @@ INFO: [Synth 8-5784] Optimized 1 bits of RAM "gen_wr_a.gen_word_narrow.mem_reg" 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:23 ; elapsed = 00:01:33 . Memory (MB): peak = 1581.938 ; gain = 482.410
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:04 ; elapsed = 00:01:10 . Memory (MB): peak = 1590.262 ; gain = 504.453
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
@@ -6513,26 +6543,26 @@ Start ROM, RAM, DSP, Shift Register and Retiming Reporting
 ---------------------------------------------------------------------------------
 
 Block RAM: Preliminary Mapping	Report (see note below)
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|Module Name                                                                                                                                                                                                                                          | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|design_1_i/axi_vdma_0/U0/\GEN_SPRT_FOR_MM2S.MM2S_LINEBUFFER_I /\GEN_LINEBUF_NO_SOF.GEN_LINEBUFFER.GEN_SYNC_FIFO.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                                            | gen_wr_a.gen_word_narrow.mem_reg | 512 x 38(READ_FIRST)   | W |   | 512 x 38(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/axi_vdma_0/U0/\GEN_SPRT_FOR_S2MM.S2MM_LINEBUFFER_I /\GEN_S2MM_FLUSH_SOF_LOGIC.GEN_LINEBUFFER_FLUSH_SOF.GEN_SYNC_FIFO_FLUSH_SOF.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                  | gen_wr_a.gen_word_narrow.mem_reg | 512 x 37(READ_FIRST)   | W |   | 512 x 37(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst          | gen_wr_a.gen_word_narrow.mem_reg | 128 x 75(NO_CHANGE)    | W |   | 128 x 75(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 128 x 74(NO_CHANGE)    | W |   | 128 x 74(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
-|design_1_i/v_axi4s_vid_out_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                           | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/v_vid_in_axi4s_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                            | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                                                                                                                                                                                                              | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|design_1_i/i_0/axi_vdma_0/U0/\GEN_SPRT_FOR_MM2S.MM2S_LINEBUFFER_I /\GEN_LINEBUF_NO_SOF.GEN_LINEBUFFER.GEN_SYNC_FIFO.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                                            | gen_wr_a.gen_word_narrow.mem_reg | 512 x 38(READ_FIRST)   | W |   | 512 x 38(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/\GEN_SPRT_FOR_S2MM.S2MM_LINEBUFFER_I /\GEN_S2MM_FLUSH_SOF_LOGIC.GEN_LINEBUFFER_FLUSH_SOF.GEN_SYNC_FIFO_FLUSH_SOF.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                  | gen_wr_a.gen_word_narrow.mem_reg | 512 x 37(READ_FIRST)   | W |   | 512 x 37(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst          | gen_wr_a.gen_word_narrow.mem_reg | 128 x 75(NO_CHANGE)    | W |   | 128 x 75(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 128 x 74(NO_CHANGE)    | W |   | 128 x 74(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
+|design_1_i/i_0/v_vid_in_axi4s_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                            | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_1/v_axi4s_vid_out_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                           | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
 
 Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
 
 Distributed RAM: Preliminary Mapping	Report (see note below)
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
-|Module Name                                                                                                                                                                                                                                            | RTL Object                                                                    | Inference      | Size (Depth x Width) | Primitives  | 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
-|design_1_i/axi_mem_intercon/\m00_couplers/auto_pc /\inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst                                                                                                | inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.mem/gdm.dm_gen.dm/RAM_reg | User Attribute | 32 x 5               | RAM32M x 1	 | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg                                              | Implied        | 16 x 9               | RAM32M x 2	 | 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
+|Module Name                                                                                                                                                                                                                                                | RTL Object                                                                    | Inference      | Size (Depth x Width) | Primitives  | 
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
+|design_1_i/i_0/axi_mem_intercon/\m00_couplers/auto_pc /\inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst                                                                                                | inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.mem/gdm.dm_gen.dm/RAM_reg | User Attribute | 32 x 5               | RAM32M x 1	 | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg                                              | Implied        | 16 x 9               | RAM32M x 2	 | 
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
 
 Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
 ---------------------------------------------------------------------------------
@@ -6542,7 +6572,7 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:31 ; elapsed = 00:01:43 . Memory (MB): peak = 1602.324 ; gain = 502.797
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:09 ; elapsed = 00:01:15 . Memory (MB): peak = 1620.633 ; gain = 534.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
@@ -6550,32 +6580,32 @@ Start Timing Optimization
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:01:34 ; elapsed = 00:01:47 . Memory (MB): peak = 1622.398 ; gain = 522.871
+Finished Timing Optimization : Time (s): cpu = 00:01:12 ; elapsed = 00:01:18 . Memory (MB): peak = 1640.332 ; gain = 554.523
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
 ---------------------------------------------------------------------------------
 
 Block RAM: Final Mapping	Report
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|Module Name                                                                                                                                                                                                                                          | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|design_1_i/axi_vdma_0/U0/\GEN_SPRT_FOR_MM2S.MM2S_LINEBUFFER_I /\GEN_LINEBUF_NO_SOF.GEN_LINEBUFFER.GEN_SYNC_FIFO.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                                            | gen_wr_a.gen_word_narrow.mem_reg | 512 x 38(READ_FIRST)   | W |   | 512 x 38(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/axi_vdma_0/U0/\GEN_SPRT_FOR_S2MM.S2MM_LINEBUFFER_I /\GEN_S2MM_FLUSH_SOF_LOGIC.GEN_LINEBUFFER_FLUSH_SOF.GEN_SYNC_FIFO_FLUSH_SOF.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                  | gen_wr_a.gen_word_narrow.mem_reg | 512 x 37(READ_FIRST)   | W |   | 512 x 37(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst          | gen_wr_a.gen_word_narrow.mem_reg | 128 x 75(NO_CHANGE)    | W |   | 128 x 75(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 128 x 74(NO_CHANGE)    | W |   | 128 x 74(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
-|design_1_i/v_axi4s_vid_out_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                           | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-|design_1_i/v_vid_in_axi4s_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                            | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                                                                                                                                                                                                              | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|design_1_i/i_0/axi_vdma_0/U0/\GEN_SPRT_FOR_MM2S.MM2S_LINEBUFFER_I /\GEN_LINEBUF_NO_SOF.GEN_LINEBUFFER.GEN_SYNC_FIFO.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                                            | gen_wr_a.gen_word_narrow.mem_reg | 512 x 38(READ_FIRST)   | W |   | 512 x 38(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/\GEN_SPRT_FOR_S2MM.S2MM_LINEBUFFER_I /\GEN_S2MM_FLUSH_SOF_LOGIC.GEN_LINEBUFFER_FLUSH_SOF.GEN_SYNC_FIFO_FLUSH_SOF.I_LINEBUFFER_FIFO/xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst                  | gen_wr_a.gen_word_narrow.mem_reg | 512 x 37(READ_FIRST)   | W |   | 512 x 37(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst          | gen_wr_a.gen_word_narrow.mem_reg | 128 x 75(NO_CHANGE)    | W |   | 128 x 75(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 128 x 74(NO_CHANGE)    | W |   | 128 x 74(NO_CHANGE)    |   | R | Port A and B     | 1      | 1      | 
+|design_1_i/i_0/v_vid_in_axi4s_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                            | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|design_1_i/i_1/v_axi4s_vid_out_0/inst/\COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst                                                                           | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 27(NO_CHANGE)    | W |   | 1 K x 27(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
 
 
 Distributed RAM: Final Mapping	Report
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
-|Module Name                                                                                                                                                                                                                                            | RTL Object                                                                    | Inference      | Size (Depth x Width) | Primitives  | 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
-|design_1_i/axi_mem_intercon/\m00_couplers/auto_pc /\inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst                                                                                                | inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.mem/gdm.dm_gen.dm/RAM_reg | User Attribute | 32 x 5               | RAM32M x 1	 | 
-|design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg                                              | Implied        | 16 x 9               | RAM32M x 2	 | 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
+|Module Name                                                                                                                                                                                                                                                | RTL Object                                                                    | Inference      | Size (Depth x Width) | Primitives  | 
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
+|design_1_i/i_0/axi_mem_intercon/\m00_couplers/auto_pc /\inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst                                                                                                | inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.mem/gdm.dm_gen.dm/RAM_reg | User Attribute | 32 x 5               | RAM32M x 1	 | 
+|design_1_i/i_0/axi_vdma_0/U0/I_PRMRY_DATAMOVER/\GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst /xpm_fifo_base_inst/\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg                                              | Implied        | 16 x 9               | RAM32M x 2	 | 
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------+----------------+----------------------+-------------+
 
 ---------------------------------------------------------------------------------
 Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -6584,7 +6614,7 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:01:41 ; elapsed = 00:01:54 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Technology Mapping : Time (s): cpu = 00:01:19 ; elapsed = 00:01:26 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -6601,40 +6631,40 @@ Start Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-3295] tying undriven pin CDC_SINGLE_REMAP_UNDERFLOW_INST/xpm_cdc_single_inst:src_in to constant 0
 WARNING: [Synth 8-3295] tying undriven pin CDC_SINGLE_REMAP_OVERFLOW_INST/xpm_cdc_single_inst:src_in to constant 0
+WARNING: [Synth 8-3295] tying undriven pin CDC_SINGLE_REMAP_UNDERFLOW_INST/xpm_cdc_single_inst:src_in to constant 0
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:01:44 ; elapsed = 00:01:58 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished IO Insertion : Time (s): cpu = 00:01:22 ; elapsed = 00:01:29 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:01:44 ; elapsed = 00:01:58 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:22 ; elapsed = 00:01:29 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:46 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:23 ; elapsed = 00:01:30 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:01:46 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:23 ; elapsed = 00:01:30 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:01:47 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:23 ; elapsed = 00:01:31 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:01:47 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:23 ; elapsed = 00:01:31 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -6695,13 +6725,13 @@ Report Cell Usage:
 |2     |BUFG       |     3|
 |3     |BUFIO      |     1|
 |4     |BUFR       |     1|
-|5     |CARRY4     |   250|
-|6     |LUT1       |   454|
-|7     |LUT2       |  1046|
-|8     |LUT3       |  1724|
-|9     |LUT4       |   907|
-|10    |LUT5       |  1128|
-|11    |LUT6       |  1699|
+|5     |CARRY4     |   259|
+|6     |LUT1       |   456|
+|7     |LUT2       |  1047|
+|8     |LUT3       |  1735|
+|9     |LUT4       |   921|
+|10    |LUT5       |  1135|
+|11    |LUT6       |  1796|
 |12    |MMCME2_ADV |     1|
 |13    |MUXF7      |   197|
 |14    |OSERDESE2  |     8|
@@ -6715,26 +6745,26 @@ Report Cell Usage:
 |25    |FDCE       |   105|
 |26    |FDPE       |    34|
 |27    |FDR        |   184|
-|28    |FDRE       |  9243|
-|29    |FDSE       |   429|
+|28    |FDRE       |  9329|
+|29    |FDSE       |   431|
 |30    |IBUF       |    11|
 |31    |IOBUF      |     2|
 |32    |OBUF       |     2|
 |33    |OBUFDS     |     4|
 +------+-----------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:01:47 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:23 ; elapsed = 00:01:31 . Memory (MB): peak = 1664.082 ; gain = 578.273
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:01:11 ; elapsed = 00:01:51 . Memory (MB): peak = 1645.590 ; gain = 504.035
-Synthesis Optimization Complete : Time (s): cpu = 00:01:47 ; elapsed = 00:02:00 . Memory (MB): peak = 1645.590 ; gain = 546.062
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:58 ; elapsed = 00:01:23 . Memory (MB): peak = 1664.082 ; gain = 547.414
+Synthesis Optimization Complete : Time (s): cpu = 00:01:24 ; elapsed = 00:01:31 . Memory (MB): peak = 1664.082 ; gain = 578.273
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.378 . Memory (MB): peak = 1649.125 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 651 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.303 . Memory (MB): peak = 1669.312 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 660 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1664.461 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1684.383 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 194 instances were transformed.
   FDR => FDRE: 184 instances
@@ -6744,10 +6774,10 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   SRL16 => SRL16E: 1 instance 
 
 INFO: [Common 17-83] Releasing license: Synthesis
-771 Infos, 94 Warnings, 1 Critical Warnings and 0 Errors encountered.
+788 Infos, 93 Warnings, 1 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:58 ; elapsed = 00:02:14 . Memory (MB): peak = 1664.461 ; gain = 564.934
+synth_design: Time (s): cpu = 00:01:31 ; elapsed = 00:01:40 . Memory (MB): peak = 1684.383 ; gain = 598.574
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
 INFO: [Common 17-1381] The checkpoint 'D:/github/VGA-study/CH6_Zynq_CamToHDMI/CH6_Zynq_CamToHDMI.runs/synth_1/design_1_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Dec 28 11:53:25 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 10:45:58 2026...

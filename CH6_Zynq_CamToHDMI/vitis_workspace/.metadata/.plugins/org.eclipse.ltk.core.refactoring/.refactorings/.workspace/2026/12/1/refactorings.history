@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete 7 resources" deleteContents="false" description="Delete 7 resources" element1="/Zynq_CamtoHDMI/src/display_ctrl_hdmi" element2="/Zynq_CamtoHDMI/src/dynclk" element3="/Zynq_CamtoHDMI/src/emio_sccb_cfg" element4="/Zynq_CamtoHDMI/src/gray_filter" element5="/Zynq_CamtoHDMI/src/ov5640" element6="/Zynq_CamtoHDMI/src/vdma_api" element7="/Zynq_CamtoHDMI/src/main.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="7" stamp="1798509308568"/>
+</session>
